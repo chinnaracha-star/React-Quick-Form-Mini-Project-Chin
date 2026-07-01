@@ -1,0 +1,41 @@
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.item:hover {
+  border-color: #c4b5fd;
+  background-color: #faf5ff;
+}
+
+.radio {
+  margin-top: 4px;
+  width: 16px;
+  height: 16px;
+  accent-color: #9333ea;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.director {
+  font-size: 13px;
+  color: #6b7280;
+}

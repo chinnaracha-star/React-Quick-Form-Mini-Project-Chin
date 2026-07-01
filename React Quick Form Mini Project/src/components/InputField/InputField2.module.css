@@ -1,0 +1,169 @@
+.formFields {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.required {
+  color: #ef4444;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 15px;
+  font-family: inherit;
+  color: #1f2937;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.input:focus,
+.textarea:focus {
+  outline: none;
+  border-color: #9333ea;
+  box-shadow: 0 0 0 3px rgba(147, 51, 234, 0.15);
+}
+
+.textarea {
+  resize: both;
+  min-height: 10px;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: #9ca3af;
+}
+
+.movieFieldset {
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.movieLegend {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.movieList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.movieItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s;
+}
+
+.movieItem:hover {
+  border-color: #c4b5fd;
+  background-color: #faf5ff;
+}
+
+.radio {
+  margin-top: 4px;
+  width: 16px;
+  height: 16px;
+  accent-color: #9333ea;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.movieDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.movieTitle {
+  font-size: 15px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.movieDirector {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 24px;
+  margin-top: 8px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.resetButton,
+.submitButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-family: inherit;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s;
+}
+
+.resetButton {
+  color: #374151;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+}
+
+.resetButton:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.submitButton {
+  color: #ffffff;
+  background: #9333ea;
+  border: 1px solid #9333ea;
+}
+
+.submitButton:hover {
+  background: #7c3aed;
+  border-color: #7c3aed;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+}

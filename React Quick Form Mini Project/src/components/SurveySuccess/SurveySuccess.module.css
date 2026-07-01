@@ -1,0 +1,123 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 28px;
+  text-align: left;
+}
+
+.summary {
+  padding: 20px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 10px;
+}
+
+.successHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.checkIcon {
+  width: 22px;
+  height: 22px;
+  color: #16a34a;
+  flex-shrink: 0;
+}
+
+.successText {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #16a34a;
+}
+
+.details {
+  margin: 0;
+}
+
+.row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.label {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: #374151;
+  flex-shrink: 0;
+}
+
+.value {
+  margin: 0;
+  font-size: 15px;
+  color: #111827;
+}
+
+.movieValue {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: #9333ea;
+}
+
+.divider {
+  margin: 16px 0;
+  border: none;
+  border-top: 1px solid #bbf7d0;
+}
+
+.commentsSection {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.commentsLabel {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.commentsBox {
+  margin: 0;
+  padding: 12px 14px;
+  font-size: 15px;
+  color: #111827;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+.newSurveyButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px 20px;
+  font-size: 15px;
+  font-family: inherit;
+  font-weight: 500;
+  color: #ffffff;
+  background: #1f2937;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.newSurveyButton:hover {
+  background: #111827;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+}
